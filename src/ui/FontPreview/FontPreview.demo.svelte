@@ -24,19 +24,27 @@
   import '@fontsource/sometype-mono/latin-700.css';
   import FontPreview from './FontPreview.svelte';
 
-  const fonts = [
-    { slug: 'space-mono', mono: 'Space Mono', note: 'current, for reference' },
-    { slug: 'share-tech-mono', mono: 'Share Tech Mono' },
-    { slug: 'dm-mono', mono: 'DM Mono' },
-    { slug: 'martian-mono', mono: 'Martian Mono' },
-    { slug: 'azeret-mono', mono: 'Azeret Mono' },
-    { slug: 'red-hat-mono', mono: 'Red Hat Mono' },
-    { slug: 'sometype-mono', mono: 'Sometype Mono' },
+  const monos = [
+    'Space Mono',
+    'Share Tech Mono',
+    'DM Mono',
+    'Martian Mono',
+    'Azeret Mono',
+    'Red Hat Mono',
+    'Sometype Mono',
   ];
+
+  const sets = monos.map((mono, i) => ({
+    set: 'ABCDEFG'.charAt(i),
+    name: mono,
+    sans: 'Inter',
+    display: 'Space Grotesk',
+    mono,
+  }));
 </script>
 
-<div class="grid w-full items-start gap-4 md:grid-cols-2 xl:grid-cols-3" data-testid="demo-fonts">
-  {#each fonts as font (font.slug)}
-    <FontPreview {...font} />
+<div class="flex w-full flex-col gap-6" data-testid="demo-fonts">
+  {#each sets as preview (preview.set)}
+    <FontPreview {...preview} />
   {/each}
 </div>
