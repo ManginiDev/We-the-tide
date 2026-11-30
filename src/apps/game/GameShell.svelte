@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Component } from 'svelte';
+  import WavesHorizontal from '@lucide/svelte/icons/waves-horizontal';
   import type { Engine } from '$src/core/engine';
   import { t } from '$src/i18n';
   import Button from '$src/ui/Button/Button.svelte';
@@ -31,7 +32,10 @@
 <div class="grid h-screen grid-rows-[auto_1fr] bg-base-100 text-base-content" data-testid="game-shell">
   <header class="navbar min-h-0 gap-2 border-b border-base-300 bg-base-200 px-4 py-2">
     <div class="flex-1">
-      <span class="text-lg font-bold text-primary">{t('game.title')}</span>
+      <span class="flex items-center gap-2 text-lg font-bold text-primary">
+        <WavesHorizontal class="size-5" aria-hidden="true" data-testid="brand-icon" />
+        {t('game.title')}
+      </span>
     </div>
     <Button size="xs" variant="ghost" data-testid="save" onclick={manualSave}>{t('ui.save')}</Button>
     <a class="btn btn-ghost btn-xs" href={wikiUrl} target="_blank" data-testid="wiki-link">{t('ui.wiki')}</a>
