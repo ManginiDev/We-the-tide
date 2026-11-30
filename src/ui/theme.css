@@ -1,4 +1,13 @@
 @import 'tailwindcss';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/space-grotesk/400.css';
+@import '@fontsource/space-grotesk/600.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/sometype-mono/400.css';
+@import '@fontsource/sometype-mono/600.css';
+@import '@fontsource/sometype-mono/700.css';
 
 @plugin 'daisyui' {
   themes: false;
@@ -71,15 +80,9 @@
 }
 
 @theme {
-  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: 'Cascadia Mono', Consolas, ui-monospace, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;
-  --font-display:
-    'Bahnschrift Condensed', 'Bahnschrift', 'Roboto Condensed', 'Avenir Next Condensed',
-    'Arial Narrow', sans-serif;
-}
-
-.font-display {
-  font-stretch: condensed;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Sometype Mono', ui-monospace, monospace;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
 }
 
 .tabular-nums {
@@ -94,4 +97,10 @@ body {
 body {
   font-family: var(--font-sans);
   font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
 }

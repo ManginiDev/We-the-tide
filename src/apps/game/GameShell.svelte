@@ -32,7 +32,7 @@
 <div class="grid h-screen grid-rows-[auto_1fr] bg-base-100 text-base-content" data-testid="game-shell">
   <header class="navbar min-h-0 gap-2 border-b border-base-300 bg-base-200 px-4 py-2">
     <div class="flex-1">
-      <span class="flex items-center gap-2 text-lg font-bold text-primary">
+      <span class="flex items-center gap-2 font-display text-lg font-bold text-primary">
         <WavesHorizontal class="size-5" aria-hidden="true" data-testid="brand-icon" />
         {t('game.title')}
       </span>
