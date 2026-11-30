@@ -40,3 +40,6 @@ desktop.ini
 # Test artifacts
 coverage/
 test-results/
+
+# Fonts under evaluation
+src/ui/FontPreview/local/
