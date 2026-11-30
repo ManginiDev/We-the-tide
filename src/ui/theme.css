@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+@plugin 'daisyui' {
+  themes: false;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'midnight';
+  default: true;
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: oklch(18% 0.07 265);
+  --color-base-200: oklch(15% 0.06 265);
+  --color-base-300: oklch(12% 0.05 265);
+  --color-base-content: oklch(89% 0.025 250);
+  --color-primary: oklch(86% 0.13 200);
+  --color-primary-content: oklch(22% 0.05 215);
+  --color-secondary: oklch(75% 0.08 260);
+  --color-secondary-content: oklch(20% 0.055 265);
+  --color-accent: oklch(78% 0.11 300);
+  --color-accent-content: oklch(21% 0.06 300);
+  --color-neutral: oklch(26% 0.085 265);
+  --color-neutral-content: oklch(91% 0.022 250);
+  --color-info: oklch(77% 0.11 245);
+  --color-info-content: oklch(21% 0.06 255);
+  --color-success: oklch(81% 0.13 160);
+  --color-success-content: oklch(22% 0.05 160);
+  --color-warning: oklch(86% 0.11 95);
+  --color-warning-content: oklch(26% 0.05 95);
+  --color-error: oklch(73% 0.16 32);
+  --color-error-content: oklch(18% 0.05 30);
+  --radius-box: 0rem;
+  --radius-field: 0rem;
+  --radius-selector: 0rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'ledger';
+  default: false;
+  prefersdark: false;
+  color-scheme: light;
+  --color-base-100: oklch(97% 0.005 230);
+  --color-base-200: oklch(94% 0.007 235);
+  --color-base-300: oklch(90% 0.01 240);
+  --color-base-content: oklch(23% 0.03 265);
+  --color-primary: oklch(46% 0.19 262);
+  --color-primary-content: oklch(98% 0.008 262);
+  --color-secondary: oklch(45% 0.04 255);
+  --color-secondary-content: oklch(98% 0.005 255);
+  --color-accent: oklch(45% 0.13 295);
+  --color-accent-content: oklch(98% 0.008 295);
+  --color-neutral: oklch(30% 0.035 265);
+  --color-neutral-content: oklch(95% 0.006 240);
+  --color-info: oklch(48% 0.1 230);
+  --color-info-content: oklch(98% 0.008 230);
+  --color-success: oklch(46% 0.1 155);
+  --color-success-content: oklch(98% 0.008 155);
+  --color-warning: oklch(48% 0.095 85);
+  --color-warning-content: oklch(98% 0.01 85);
+  --color-error: oklch(51% 0.19 33);
+  --color-error-content: oklch(98% 0.008 33);
+  --radius-box: 0rem;
+  --radius-field: 0rem;
+  --radius-selector: 0rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme {
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, ui-monospace, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;
+  --font-display:
+    'Bahnschrift Condensed', 'Bahnschrift', 'Roboto Condensed', 'Avenir Next Condensed',
+    'Arial Narrow', sans-serif;
+}
+
+.font-display {
+  font-stretch: condensed;
+}
+
+.tabular-nums {
+  font-family: var(--font-mono);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}

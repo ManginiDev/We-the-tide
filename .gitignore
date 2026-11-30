@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+*.tsbuildinfo
+
+# Bun
+.bun/
+bun-debug.log*
+
+# Svelte
+.svelte-kit/
+
+# Env & secrets
+.env
+.env.*
+
+# Claude / AI files
+.claude/
+CLAUDE*.md
+
+# All markdown except README
+*.md
+!README.md
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test artifacts
+coverage/
+test-results/
