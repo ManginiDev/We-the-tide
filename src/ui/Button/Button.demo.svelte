@@ -20,5 +20,13 @@
       <Button {size} disabled>disabled</Button>
     </div>
   {/each}
+  {#each ['btn-soft', 'btn-outline'] as style (style)}
+    <div class="flex flex-wrap items-center gap-2" data-testid="demo-button-{style}">
+      <span class="w-14 text-xs opacity-60">{style.slice(4)}</span>
+      {#each ['primary', 'error'] as const as variant (variant)}
+        <Button {variant} class={style} onclick={() => clicks++}>{variant}</Button>
+      {/each}
+    </div>
+  {/each}
   <p class="text-sm opacity-70">Clicked {clicks} times</p>
 </div>

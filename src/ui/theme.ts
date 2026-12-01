@@ -1,4 +1,4 @@
-export type Theme = 'midnight' | 'ledger';
+export type Theme = 'undertow-dark' | 'undertow-light';
 
 const KEY = 'we-the-tide:theme';
 const listeners = new Set<(theme: Theme) => void>();
@@ -6,14 +6,14 @@ const listeners = new Set<(theme: Theme) => void>();
 function stored(): Theme | null {
   try {
     const value = localStorage.getItem(KEY);
-    return value === 'midnight' || value === 'ledger' ? value : null;
+    return value === 'undertow-dark' || value === 'undertow-light' ? value : null;
   } catch {
     return null;
   }
 }
 
 function preferred(): Theme {
-  return matchMedia('(prefers-color-scheme: light)').matches ? 'ledger' : 'midnight';
+  return matchMedia('(prefers-color-scheme: light)').matches ? 'undertow-light' : 'undertow-dark';
 }
 
 function apply(theme: Theme): void {
@@ -22,7 +22,7 @@ function apply(theme: Theme): void {
 }
 
 export function currentTheme(): Theme {
-  return document.documentElement.getAttribute('data-theme') === 'ledger' ? 'ledger' : 'midnight';
+  return document.documentElement.getAttribute('data-theme') === 'undertow-light' ? 'undertow-light' : 'undertow-dark';
 }
 
 export function initTheme(): void {
@@ -30,7 +30,7 @@ export function initTheme(): void {
 }
 
 export function toggleTheme(): void {
-  const next: Theme = currentTheme() === 'midnight' ? 'ledger' : 'midnight';
+  const next: Theme = currentTheme() === 'undertow-dark' ? 'undertow-light' : 'undertow-dark';
   apply(next);
   try {
     localStorage.setItem(KEY, next);

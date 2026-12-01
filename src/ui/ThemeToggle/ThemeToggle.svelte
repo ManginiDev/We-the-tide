@@ -10,7 +10,7 @@
 </script>
 
 <button type="button" class="btn btn-ghost btn-xs btn-square" aria-label={label} title={label} data-testid="theme-toggle" onclick={toggleTheme}>
-  {#if theme === 'midnight'}
+  {#if theme === 'undertow-dark'}
     <Sun class="size-4" aria-hidden="true" />
   {:else}
     <Moon class="size-4" aria-hidden="true" />
