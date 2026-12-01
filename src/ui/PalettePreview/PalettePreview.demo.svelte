@@ -6,6 +6,7 @@
   import PalettePreview from './PalettePreview.svelte';
 
   const palettes = [
+    { id: 'proposal', letter: 'N', name: 'Proposal' },
     { id: 'current', letter: 'A', name: 'Current' },
     { id: 'beacon', letter: 'H', name: 'Beacon' },
     { id: 'neon', letter: 'I', name: 'Neon' },
