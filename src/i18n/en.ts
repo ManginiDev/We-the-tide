@@ -16,6 +16,9 @@ export const en: Record<string, string> = {
   'ui.noProduction': 'No production yet',
   'ui.noFeatures': 'No features yet.',
 
+  'wiki.home.title': 'Main page',
+  'wiki.home.spoilers': 'This wiki contains spoilers for every act.',
+
   'log.offline': 'You were away for {time}.',
   'log.saveError': 'Your save could not be loaded ({error}). A backup was kept.',
 };
