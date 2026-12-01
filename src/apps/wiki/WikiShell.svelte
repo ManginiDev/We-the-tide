@@ -13,7 +13,7 @@
   const page = $derived(pages.find((p) => p.id === current) ?? pages[0]);
 </script>
 
-<div class="grid min-h-screen grid-cols-1 bg-base-100 text-base-content md:grid-cols-[16rem_1fr]" data-testid="wiki-shell">
+<div class="grid min-h-screen grid-cols-1 grid-rows-[auto_1fr] bg-base-100 text-base-content md:grid-cols-[16rem_1fr] md:grid-rows-[1fr]" data-testid="wiki-shell">
   <nav class="border-r border-base-300 bg-base-200 p-4">
     <header class="mb-4 flex items-center justify-between gap-2">
       <a href={import.meta.env.BASE_URL} class="flex items-center gap-2 font-display text-lg font-bold text-primary" data-testid="wiki-home">
