@@ -104,3 +104,7 @@ h2,
 h3 {
   font-family: var(--font-display);
 }
+
+[data-theme='undertow-dark'] :is(.badge-soft, .badge-outline).badge-neutral {
+  --badge-color: oklch(75% 0.05 255);
+}
