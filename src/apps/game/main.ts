@@ -16,7 +16,7 @@ const engine = new Engine(loaded.state ?? undefined);
 if (loaded.error) engine.log('log.saveError', { error: loaded.error });
 
 const away = engine.catchUp();
-if (away > 60_000) engine.log('log.offline', { time: formatDuration(away) });
+if (away > 0) engine.log('log.offline', { time: formatDuration(away) });
 engine.start();
 
 const save = () => saveToStorage(engine.state, localStorage);

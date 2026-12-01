@@ -1,4 +1,5 @@
 import { getAction } from './actions';
+import { AWAY_AFTER_MS, bankAway } from './away';
 import type { Ctx, LogParams } from './context';
 import { performReset } from './resets';
 import { nextRandom } from './rng';
@@ -6,9 +7,6 @@ import { createState, type GameState } from './state';
 import { allSystems } from './systems';
 
 export const TICK_MS = 100;
-/** Offline progress is capped. */
-export const MAX_OFFLINE_MS = 24 * 3600 * 1000;
-/** Offline catch-up never runs more than this many steps; steps get longer instead. */
 const MAX_STEPS = 3600;
 /** How often the UI is told to refresh. */
 const NOTIFY_MS = 200;
@@ -57,13 +55,14 @@ export class Engine {
     }
   }
 
-  /** Simulate real time elapsed since the last tick (capped). Returns ms simulated. */
   catchUp(now = Date.now()): number {
-    const away = Math.min(Math.max(0, now - this.state.lastTick), MAX_OFFLINE_MS);
-    this.simulate(away * this.speed);
+    const gap = Math.max(0, now - this.state.lastTick);
+    let banked = 0;
+    if (gap >= AWAY_AFTER_MS) banked = bankAway(this.state, gap);
+    else this.simulate(gap * this.speed);
     this.state.lastTick = now;
     this.notify();
-    return away;
+    return banked;
   }
 
   start(): void {
