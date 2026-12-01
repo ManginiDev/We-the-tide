@@ -7,6 +7,12 @@
 
   const palettes = [
     { id: 'current', letter: 'A', name: 'Current' },
+    { id: 'beacon', letter: 'H', name: 'Beacon' },
+    { id: 'neon', letter: 'I', name: 'Neon' },
+    { id: 'acid', letter: 'J', name: 'Acid' },
+    { id: 'ultra', letter: 'K', name: 'Ultra' },
+    { id: 'mint', letter: 'L', name: 'Mint' },
+    { id: 'ice', letter: 'M', name: 'Ice' },
     { id: 'harbor', letter: 'B', name: 'Harbor' },
     { id: 'mono', letter: 'C', name: 'Mono' },
     { id: 'kelp', letter: 'D', name: 'Kelp' },
