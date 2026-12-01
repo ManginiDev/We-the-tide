@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "test": "bun test tests/unit src",
-    "sim": "bun test tests/sim"
+    "sim": "bun test tests/sim",
+    "deploy": "bun scripts/deploy.ts"
   },
   "dependencies": {
     "@floating-ui/dom": "^1.8.0",

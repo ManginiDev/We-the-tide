@@ -2,6 +2,8 @@
 
 An incremental game that runs in the browser.
 
+Play: https://managinidev.github.io/We-the-tide/
+
 ## Development
 
 Requires [Bun](https://bun.sh).
@@ -13,6 +15,7 @@ bun run test     # unit tests
 bun run sim      # gameplay simulations
 bun run check    # type check
 bun run build    # static build in dist/
+bun run deploy   # build and publish to GitHub Pages (gh-pages branch)
 ```
 
 ## Scripting
