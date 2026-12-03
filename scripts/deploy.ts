@@ -25,13 +25,13 @@ await $`git --git-dir=${gitDir} --work-tree=${dist} add -A -f .`.cwd(dist).env(e
 const tree = (await $`git write-tree`.env(env).text()).trim();
 rmSync(index, { force: true });
 
-const remote = await $`git ls-remote --heads origin gh-pages`.text();
+const remote = await $`git ls-remote --heads origin live`.text();
 let parent: string[] = [];
 if (remote.trim()) {
-  await $`git fetch -q origin gh-pages`;
+  await $`git fetch -q origin live`;
   parent = ['-p', (await $`git rev-parse FETCH_HEAD`.text()).trim()];
 }
 
 const source = (await $`git rev-parse --short HEAD`.text()).trim();
 const commit = (await $`git commit-tree ${tree} ${parent} -m ${`Deploy ${source}`}`.text()).trim();
-await $`git push origin ${commit}:refs/heads/gh-pages`;
+await $`git push origin ${commit}:refs/heads/live`;
