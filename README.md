@@ -2,7 +2,7 @@
 
 An incremental game that runs in the browser.
 
-Play: https://manginidev.github.io/We-the-tide/
+Play: https://we-the-tide.com/
 
 ## Development
 

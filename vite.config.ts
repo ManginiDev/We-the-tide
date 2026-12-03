@@ -6,8 +6,7 @@ import { resolve } from 'node:path';
 const root = import.meta.dirname;
 
 export default defineConfig(({ command }) => ({
-  // GitHub Pages serves the game from /We-the-tide/ (case-sensitive).
-  base: command === 'build' ? '/We-the-tide/' : '/',
+  base: command === 'build' ? './' : '/',
   plugins: [tailwindcss(), svelte()],
   resolve: {
     alias: { $src: resolve(root, 'src') },
